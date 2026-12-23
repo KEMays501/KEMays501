@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm KEMays501
 
-<!--
-**KEMays501/KEMays501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · Tinkering with Linux
 
-Here are some ideas to get you started:
+I'm a full-stack developer. Hello, world. Writing from Ottawa, Canada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 📍 Around Ottawa, Canada
+- 🧪 Exploring CSS
+
+## Things I build with
+
+- Python & pandas
+- Go & Docker
+- Python
+- OCaml
+- HTML & CSS
+- TypeScript, React & Node.js
+
+## Random fact
+
+- ⚡ I think naming things is the hard part.
+
+## When I'm not coding
+
+- Into skateboarding
+- Will happily debate editor themes
+
+_Thanks for stopping by!_
